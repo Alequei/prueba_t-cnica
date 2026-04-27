@@ -1,0 +1,162 @@
+[
+    {
+        "id": "1",
+        "username": "alice",
+        "avatar": "https://i.pravatar.cc/150?img=1",
+        "content": "Disfrutando el café de la mañana ☕",
+        "image": null,
+        "createdAt": "2026-04-27T08:00:00Z"
+    },
+    {
+        "id": "2",
+        "username": "bob",
+        "avatar": "https://i.pravatar.cc/150?img=2",
+        "content": "Día perfecto para salir a correr",
+        "image": "https://picsum.photos/400/300?random=1",
+        "createdAt": "2026-04-27T07:30:00Z"
+    },
+    {
+        "id": "3",
+        "username": "charlie",
+        "avatar": "https://i.pravatar.cc/150?img=3",
+        "content": "Aprendiendo Flutter 🚀",
+        "image": null,
+        "createdAt": "2026-04-27T07:00:00Z"
+    },
+    {
+        "id": "4",
+        "username": "diana",
+        "avatar": "https://i.pravatar.cc/150?img=4",
+        "content": "Atardecer increíble hoy",
+        "image": "https://picsum.photos/400/300?random=2",
+        "createdAt": "2026-04-26T20:00:00Z"
+    },
+    {
+        "id": "5",
+        "username": "edgar",
+        "avatar": "https://i.pravatar.cc/150?img=5",
+        "content": "Nuevo setup listo 💻",
+        "image": "https://picsum.photos/400/300?random=3",
+        "createdAt": "2026-04-26T18:00:00Z"
+    },
+    {
+        "id": "6",
+        "username": "fiona",
+        "avatar": "https://i.pravatar.cc/150?img=6",
+        "content": "Leyendo un buen libro",
+        "image": null,
+        "createdAt": "2026-04-26T17:00:00Z"
+    },
+    {
+        "id": "7",
+        "username": "george",
+        "avatar": "https://i.pravatar.cc/150?img=7",
+        "content": "Viaje improvisado ✈️",
+        "image": "https://picsum.photos/400/300?random=4",
+        "createdAt": "2026-04-26T15:30:00Z"
+    },
+    {
+        "id": "8",
+        "username": "hannah",
+        "avatar": "https://i.pravatar.cc/150?img=8",
+        "content": "Cocinando algo rico 🍝",
+        "image": null,
+        "createdAt": "2026-04-26T14:00:00Z"
+    },
+    {
+        "id": "9",
+        "username": "ian",
+        "avatar": "https://i.pravatar.cc/150?img=9",
+        "content": "Domingo de relax",
+        "image": "https://picsum.photos/400/300?random=5",
+        "createdAt": "2026-04-26T12:00:00Z"
+    },
+    {
+        "id": "10",
+        "username": "julia",
+        "avatar": "https://i.pravatar.cc/150?img=10",
+        "content": "Nuevo proyecto en camino 👀",
+        "image": null,
+        "createdAt": "2026-04-26T10:00:00Z"
+    },
+    {
+        "id": "11",
+        "username": "kevin",
+        "avatar": "https://i.pravatar.cc/150?img=11",
+        "content": "Gym time 💪",
+        "image": "https://picsum.photos/400/300?random=6",
+        "createdAt": "2026-04-26T09:00:00Z"
+    },
+    {
+        "id": "12",
+        "username": "laura",
+        "avatar": "https://i.pravatar.cc/150?img=12",
+        "content": "Amando este clima",
+        "image": null,
+        "createdAt": "2026-04-26T08:30:00Z"
+    },
+    {
+        "id": "13",
+        "username": "mike",
+        "avatar": "https://i.pravatar.cc/150?img=13",
+        "content": "Partido intenso ⚽",
+        "image": "https://picsum.photos/400/300?random=7",
+        "createdAt": "2026-04-25T22:00:00Z"
+    },
+    {
+        "id": "14",
+        "username": "nina",
+        "avatar": "https://i.pravatar.cc/150?img=14",
+        "content": "Arte callejero 🎨",
+        "image": "https://picsum.photos/400/300?random=8",
+        "createdAt": "2026-04-25T20:30:00Z"
+    },
+    {
+        "id": "15",
+        "username": "oscar",
+        "avatar": "https://i.pravatar.cc/150?img=15",
+        "content": "Viernes de peli 🍿",
+        "image": null,
+        "createdAt": "2026-04-25T19:00:00Z"
+    },
+    {
+        "id": "16",
+        "username": "paula",
+        "avatar": "https://i.pravatar.cc/150?img=16",
+        "content": "Nueva receta probada 😋",
+        "image": "https://picsum.photos/400/300?random=9",
+        "createdAt": "2026-04-25T18:00:00Z"
+    },
+    {
+        "id": "17",
+        "username": "quentin",
+        "avatar": "https://i.pravatar.cc/150?img=17",
+        "content": "Trabajando en algo grande...",
+        "image": null,
+        "createdAt": "2026-04-25T16:00:00Z"
+    },
+    {
+        "id": "18",
+        "username": "rachel",
+        "avatar": "https://i.pravatar.cc/150?img=18",
+        "content": "Día de playa 🌊",
+        "image": "https://picsum.photos/400/300?random=10",
+        "createdAt": "2026-04-25T14:00:00Z"
+    },
+    {
+        "id": "19",
+        "username": "steve",
+        "avatar": "https://i.pravatar.cc/150?img=19",
+        "content": "Debugging todo el día 😅",
+        "image": null,
+        "createdAt": "2026-04-25T12:00:00Z"
+    },
+    {
+        "id": "20",
+        "username": "tina",
+        "avatar": "https://i.pravatar.cc/150?img=20",
+        "content": "Listo para el fin de semana 🎉",
+        "image": "https://picsum.photos/400/300?random=11",
+        "createdAt": "2026-04-25T10:00:00Z"
+    }
+]
